@@ -1,5 +1,5 @@
 
-# Project 03 — Moving Average Strategy Backtesting
+# Moving Average Strategy Backtesting
 
 ## Objective
 Backtest a moving average crossover strategy and evaluate the impact of 0.1% transaction costs.
